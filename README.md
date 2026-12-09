@@ -19,7 +19,7 @@ Notes: Trained on local hardware with limited epochs. The validation loss indica
 
 
 
-![Δ F1 per intent](f1_diff.png)
+![Δ F1 per intent](diff_table.png)
 
 *RoBERTa − MLP. Positive = RoBERTa better.*  
 
